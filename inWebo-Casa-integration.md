@@ -1,9 +1,9 @@
 # Configuring Gluu for self-service 2FA with inWebo
 
 ## Overview
-The Gluu Server supports a wide range of open standard authentication mechanisms and workflows, such as OTP, mobile push notifications, FIDO, browser certificates and more. In addition, Gluu supports authentication products from commercial vendors like inWebo, a provider of multi-factor authentication (MFA) solutions for web, mobile, and non-web applications like RADIUS, VPN, and Wi-Fi.
+The Gluu Server supports a wide range of open standard authentication mechanisms and workflows, such as OTP, mobile push notifications, FIDO, browser certificates and more. In addition, Gluu supports authentication products from commercial vendors like [inWebo](https://inwebo.com), a provider of multi-factor authentication (MFA) solutions for web, mobile, and non-web applications like RADIUS, VPN, and Wi-Fi.
 
-In this tutorial, we'll explain how to configure the Gluu Server for two-factor authentication (2FA) using inWebo’s browser-based authentication mechanism, called Virtual Authenticator, and inWebo’s desktop and mobile app, called Authenticator 6. We'll also demonstrate how to setup Casa, the Gluu Server's self-service portal, so end-user's can manage their own inWebo credentials. 
+In this tutorial, we'll explain how to configure the [Gluu Server](https://gluu.org) for two-factor authentication (2FA) using inWebo’s browser-based authentication mechanism, called Virtual Authenticator, and inWebo’s desktop and mobile app, called Authenticator 6. We'll also demonstrate how to setup [Casa](https://casa.gluu.org), the Gluu Server's self-service portal, so end-user's can manage their own inWebo credentials. 
 
 ## Prerequisites
 1. A Gluu Server -- ([Installation instructions](https://gluu.org/docs/ce/3.1.6/installation-guide/))    
