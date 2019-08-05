@@ -6,24 +6,32 @@ The Gluu Server supports a wide range of open standard authentication mechanisms
 In this tutorial, we'll explain how to configure the Gluu Server for two-factor authentication (2FA) using inWebo’s browser-based authentication mechanism, called Virtual Authenticator, and inWebo’s desktop and mobile app, called Authenticator 6. We'll also demonstrate how to setup Casa, the Gluu Server's self-service portal, so end-user's can manage their own inWebo credentials. 
 
 ## Prerequisites
-1. A Gluu Server -- ([Installation instructions](https://gluu.org/docs/ce/3.1.6/installation-guide/));
-1. The [inWebo installation script](https://github.com/GluuFederation/oxAuth/blob/version_3.1.6/Server/integrations/inwebo/inwebo.py), which is included in the default Gluu Server distribution;
-1. An account (Service ID) with inWebo.
-1. The inwebo mobile app.
+1. A Gluu Server -- ([Installation instructions](https://gluu.org/docs/ce/3.1.6/installation-guide/))    
+1. The [inWebo installation script](https://github.com/GluuFederation/oxAuth/blob/version_3.1.6/Server/integrations/inwebo/inwebo.py), which is included in the default Gluu Server distribution    
+1. An account (Service ID) with inWebo   
+1. The inwebo mobile app     
 
-## Configure inWebo Account
-1. Create an inWebo account.
-1. Download certificates for API access. Read [this article](https://inwebo.atlassian.net/wiki/spaces/DOCS/pages/1690872/General+principle) for more details. 
+## Configure inWebo Account     
+1. Create an inWebo account      
+1. Download certificates for API access. Read [this article](https://inwebo.atlassian.net/wiki/spaces/DOCS/pages/1690872/General+principle) for more details     
 
 ## Configure Gluu Server Chroot
-1. Prepare the inwebo credential file `/etc/certs/inwebo_creds.json` with `CERT_PASSWORD` which will contain the passphrase of the configured certificates. The format of the inwebo_creds.json file is - {"CERT_PASSWORD": "<password_in_plain_text>"}
-1. Download the certificate (needed to make calls to inWebo’s API) from the inWebo console. Place the certificate in `/etc/certs/<Filename.p12>`
+1. Prepare the inwebo credential file `/etc/certs/inwebo_creds.json` with `CERT_PASSWORD` which will contain the passphrase of the configured certificates. The format of the inwebo_creds.json file is - {"CERT_PASSWORD": "<password_in_plain_text>"}      
+1. Download the certificate (needed to make calls to inWebo’s API) from the inWebo console. Place the certificate in `/etc/certs/<Filename.p12>`      
 
 ## Configure oxTrust
+There are two steps to complete from within oxTrust:
+
+1. Enable the inWebo authentication mechanism
+1. Make inWebo the default authentication mechanism  
+
+### Enable inWebo
 Follow the steps below to configure inWebo authentication via the oxTrust Admin GUI.
-1. Navigate to `Configuration` > `Manage Custom Scripts`.
-1. Click on the Person Authentication tab.
+
+1. Navigate to `Configuration` > `Manage Custom Scripts`    
+1. Click on the Person Authentication tab      
 1. Scroll down to the inWebo authentication script and configure the following parameters
+
     ```
     <table>
     <th>Property name</th><th>Property value</th>
@@ -37,18 +45,14 @@ Follow the steps below to configure inWebo authentication via the oxTrust Admin 
     </table>
     ```
 
-4.	Enable the script by ticking the check box "Enabled"
+1.	Enable the script by ticking the check box "Enabled"
  
-Now, inWebo is an available authentication mechanism for your Gluu Server. This means that, using OpenID Connect acr_values, applications can now request inWebo authentication for users.
-<br/>Note:To make sure inWebo  has been enabled successfully, you can check your Gluu Server's OpenID Connect configuration by navigating to the following URL: https://your.hostname/.well-known/openid-configuration. Find "acr_values_supported": and you should see "inwebo".
+Now, inWebo is an available authentication mechanism for your Gluu Server. This means that, using OpenID Connect `acr_values`, applications can now request inWebo authentication for their users, or inWebo authentication can be specified as the default authentication mechanism for all apps leveraging your Gluu Server for authentication. 
 
-# Make inWebo the Default Authentication Mechanism
-Now applications can request inWebo authentication, but what if you want to make inWebo your default authentication mechanism? You can follow these instructions:
-1.	Navigate to Configuration > Manage Authentication.
-2.	Select the Default Authentication Method tab.
-3.	In the Default Authentication Method window you will see two options: Default acr and oxTrust acr.
-* The oxTrust acr field controls the authentication mechanism that is presented to access the oxTrust dashboard GUI (the application you are in).
-* The Default acr field controls the default authentication mechanism that is presented to users from all applications that leverage your Gluu Server for authentication.
+### Make inWebo the Default 
 
-You can change one or both fields to inWebo authentication as you see fit. If you want inWebo to be the default authentication mechanism for access to oxTrust and all other applications that leverage your Gluu Server, change both fields to “inwebo”.
+Follow these instructions to make inWebo the default authentication mechanism for your Gluu Server:
 
+1.	Navigate to `Configuration` > `Manage Authentication` 
+1.	Select the `Default Authentication Method` tab.  
+1.	In the Default Authentication Method window, you will see two options: `Default acr` and `oxTrust acr`. For the sake of this tutorial, simply change the `default_acr` field to inWebo. 
