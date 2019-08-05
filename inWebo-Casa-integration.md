@@ -5,6 +5,9 @@ The Gluu Server supports a wide range of open standard authentication mechanisms
 
 In this tutorial, we'll explain how to configure the [Gluu Server](https://gluu.org) for two-factor authentication (2FA) using inWebo’s browser-based authentication mechanism, called Virtual Authenticator, and inWebo’s desktop and mobile app, called Authenticator 6. We'll also demonstrate how to setup [Casa](https://casa.gluu.org), the Gluu Server's self-service portal, so end-user's can manage their own inWebo credentials. 
 
+By the end of the tutorial, you'll have an enterprise-grade IAM platform with 2FA and a self-service portal for end-users to manage their strong credentials. 
+
+
 ## Prerequisites
 1. Gluu Server -- ([Installation instructions](https://gluu.org/docs/ce/3.1.6/installation-guide/))    
 1. Casa -- ([Installation instructions](https://gluu.org/docs/casa/)) 
