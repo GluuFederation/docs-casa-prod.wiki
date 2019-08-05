@@ -1,4 +1,4 @@
-# Configuring Gluu for 2FA with inWebo
+# Configuring Gluu for self-service 2FA with inWebo
 
 ## Overview
 The Gluu Server supports a wide range of open standard authentication mechanisms and workflows, such as OTP, mobile push notifications, FIDO, browser certificates and more. In addition, Gluu supports authentication products from commercial vendors like inWebo, a provider of multi-factor authentication (MFA) solutions for web, mobile, and non-web applications like RADIUS, VPN, and Wi-Fi.
@@ -56,3 +56,9 @@ To make inWebo authentication the default authentication mechanism for all apps 
 1.	Navigate to `Configuration` > `Manage Authentication` 
 1.	Select the `Default Authentication Method` tab.  
 1.	In the Default Authentication Method window, you will see two options: `Default acr` and `oxTrust acr`. For the sake of this tutorial, simply change the `default_acr` field to inWebo. 
+
+## Test 2FA
+
+## Setup Casa
+
+## Test Self-Service
