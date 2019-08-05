@@ -1,4 +1,4 @@
-# Configuring Gluu for self-service 2FA with inWebo and Casa
+# Configuring Gluu for self-service 2FA with Casa and inWebo
 
 ## Overview
 The Gluu Server supports a wide range of open standard authentication mechanisms and workflows, such as OTP, mobile push notifications, FIDO, browser certificates and more. In addition, Gluu supports authentication products from commercial vendors like [inWebo](https://inwebo.com), a provider of multi-factor authentication (MFA) solutions for web, mobile, and non-web applications like RADIUS, VPN, and Wi-Fi.
