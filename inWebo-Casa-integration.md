@@ -23,7 +23,7 @@ For this tutorial, you'll need the following:
 1. Download the certificate from the inWebo console, which is needed to make calls to inWebo’s API. Place the certificate in `/etc/certs/<Filename.p12>`      
 
 ## Configure oxTrust
-There are two steps to complete from within oxTrust:
+There are two steps to complete from within the Gluu Server admin dashboard, oxTrust:
 
 1. [Enable the inWebo authentication mechanism](#enable-inwebo)
 1. [Make inWebo authentication default](#make-inwebo-the-default)  
