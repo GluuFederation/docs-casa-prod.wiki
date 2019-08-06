@@ -60,8 +60,33 @@ To make inWebo authentication the default mechanism for apps leveraging your Glu
 1.	Select the `Default Authentication Method` tab.  
 1.	You'll see two options: `Default acr` and `oxTrust acr`. For the sake of this tutorial, simply change the `default_acr` field to inWebo. 
 
-## Test 2FA
-
 ## Setup Casa
+Now that the Gluu Server has been configured to support inWebo authentication, we can move on to configuring inWebo in Casa so that end-users can easily enroll and manage inWebo credentials. 
 
-## Test Self-Service
+Follow these steps: 
+
+1. As an admin user, navigate to the Plugins section of your Casa web admin portal:   `../admin/plugins.zul` 
+1. Upload the inWebo Plugin
+1. Start the in Webo Plugin
+1. Navigate to the Enabled Authentication Mechanisms section of your Casa admin portal: `..admin/methods.zul` 
+1. Select inWebo
+1. Save 
+
+## Enroll Devices
+
+Now inWebo credentials can be enrolled and managed via Casa. Navigate back to your credential dashboard, and you will see a new widget for inWebo Devices. 
+
+1. Click the button to Manage inWebo devices. 
+1. Click Ready
+1. Enroll your device using one of the supported registration mechanisms
+
+Repeat the above steps with another device, so you have two forms of 2FA registered for your account. 
+
+## Turn on inWebo 2FA
+
+Now that you have inWebo devices enrolled, navigate back to your credential dashboard and set your preferred authentication mechanism to inWebo. Now, your logins that require 2FA will present inWebo. 
+
+## Test
+Simply sign out and sign back in to Casa to test inWebo authentication. Alternatively, you can setup a quick test RP application and configure it to use the Gluu Server and inWebo for authentication to test a more standard user flow. 
+
+Now you have an IDP with strong 2FA and a self-service portal ready to go. Simply connect your web, mobile, and non-web applications to the IDP for SSO to further leverage your new authentication security foundation! 
