@@ -88,6 +88,6 @@ Repeat the above steps with another device so you have two forms of 2FA register
 Now that you have enrolled inWebo devices for your account, navigate back to your credential dashboard and set your preferred authentication mechanism to inWebo. Any of your sign in attempts that require 2FA will now present inWebo. 
 
 ## Test
-Sign out and sign back in to Casa to test inWebo authentication. Alternatively, you can setup a quick test RP application and configure it to use the Gluu Server and inWebo for authentication. This would be a more standard "SSO & 2FA" user experience.  
+Sign out and sign back in to Casa to test inWebo authentication. Alternatively, you can setup a quick test RP application and test a more standard "SSO & 2FA" user experience.  
 
-Now you have an IDP with strong 2FA and a self-service portal ready to go. Simply configure SSO to your web, mobile, and non-web applications to further leverage your new secure identity infrastructure! 
+Now you have an IDP with self-service 2FA ready to go. Simply configure single sign-on (SSO) for your web, mobile, and non-web applications to further leverage your new secure identity infrastructure! 
