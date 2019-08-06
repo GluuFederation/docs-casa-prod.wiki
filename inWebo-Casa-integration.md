@@ -34,7 +34,7 @@ Follow the steps below to configure inWebo authentication via the oxTrust Admin 
 1. Click on the Person Authentication tab      
 1. Scroll down to the inWebo authentication script and configure the following parameters
 
-    ```
+    
     <table>
     <th>Property name</th><th>Property value</th>
     <tr><td>iw_cert_store_type</td><td>pkcs12</tr>
@@ -45,7 +45,7 @@ Follow the steps below to configure inWebo authentication via the oxTrust Admin 
     <tr><td>iw_push_withoutpin</td><td>false</td></tr>
     <tr><td>2fa_requisite</td><td>false</td></tr>
     </table>
-    ```
+    
 
 1.	Enable the script by ticking the check box "Enabled"
  
