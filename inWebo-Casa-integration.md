@@ -5,7 +5,7 @@ As an identity provider (IDP), the Gluu Server supports a wide range of standard
 
 In this tutorial, we'll explain how to configure the [Gluu Server](https://gluu.org) for 2FA using inWebo’s browser-based authentication mechanism, called Virtual Authenticator, and inWebo’s desktop and mobile app, called Authenticator 6. 
 
-We'll also demonstrate how to setup [Casa](https://casa.gluu.org), a self-service portal for the Gluu Server, so end-user's can manage their inWebo 2FA credentials from within your IDP's domain. The value-add here is that end-users don't need to be redirected to an inWebo dashboard to manage their credentials -- they can do it directly from within your organizations account security portal.   
+We'll also demonstrate how to setup [Casa](https://casa.gluu.org), a self-service portal for the Gluu Server, so end-user's can manage their inWebo 2FA credentials from within your IDP's domain. The value-add here is that end-users don't need to be redirected to an inWebo dashboard to manage their credentials -- they can do it directly from within your organizations own account security portal.   
 
 ## Prerequisites
 For this tutorial, you'll need the following: 
