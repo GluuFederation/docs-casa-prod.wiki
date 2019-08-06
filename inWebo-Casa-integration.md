@@ -7,6 +7,8 @@ In this tutorial, we'll explain how to configure the [Gluu Server](https://gluu.
 
 
 ## Prerequisites
+For this tutorial, you'll need the following: 
+
 1. Gluu Server -- ([Installation instructions](https://gluu.org/docs/ce/3.1.6/installation-guide/))    
 1. Casa -- ([Installation instructions](https://gluu.org/docs/casa/)) 
 1. The [inWebo installation script](https://github.com/GluuFederation/oxAuth/blob/version_3.1.6/Server/integrations/inwebo/inwebo.py), which is included in the default Gluu Server distribution    
