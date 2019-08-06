@@ -54,7 +54,7 @@ Now, inWebo is an available authentication mechanism for your Gluu Server. This 
 
 ### Make inWebo the Default 
 
-To make inWebo authentication the default mechanism for apps leveraging your Gluu Server, follow these instructions: 
+To make inWebo your IDP's default authentication mechanism, follow these instructions: 
 
 1.	Navigate to `Configuration` > `Manage Authentication` 
 1.	Select the `Default Authentication Method` tab.  
