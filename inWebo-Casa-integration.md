@@ -29,7 +29,7 @@ There are two steps to complete from within the Gluu Server admin dashboard, oxT
 1. [Make inWebo authentication default](#make-inwebo-the-default)  
 
 ### Enable inWebo
-Follow the steps below to configure inWebo authentication via the oxTrust Admin GUI.
+Follow the steps below to configure inWebo authentication:
 
 1. Navigate to `Configuration` > `Manage Custom Scripts`    
 1. Click on the Person Authentication tab      
@@ -50,18 +50,19 @@ Follow the steps below to configure inWebo authentication via the oxTrust Admin 
 
 1.	Enable the script by ticking the check box "Enabled"
  
-Now, inWebo is an available authentication mechanism for your Gluu Server. This means that, using OpenID Connect `acr_values`, applications can now request inWebo authentication for their users. For the purpose of this tutorial, next we'll make inWebo the default authentication mechanism.  
+Now, inWebo is an available authentication mechanism for your Gluu Server. Using OpenID Connect `acr_values`, applications can request inWebo authentication for their users. For the purpose of this tutorial, next we'll make inWebo the default authentication mechanism for your IDP. 
 
 ### Make inWebo the Default 
-
-To make inWebo your IDP's default authentication mechanism, follow these instructions: 
+Follow these steps: 
 
 1.	Navigate to `Configuration` > `Manage Authentication` 
 1.	Select the `Default Authentication Method` tab.  
 1.	You'll see two options: `Default acr` and `oxTrust acr`. For the sake of this tutorial, simply change the `default_acr` field to inWebo. 
 
+Now the Gluu Server has been configured to enforce inWebo authentication. 
+
 ## Setup Casa
-Now that the Gluu Server has been configured to support inWebo authentication, we can move on to configuring inWebo in Casa so that end-users can easily enroll and manage inWebo credentials. 
+Next, let's configure inWebo in Casa so end-users can easily enroll and manage their inWebo authentication credentials. 
 
 Follow these steps: 
 
@@ -80,13 +81,13 @@ Now inWebo credentials can be enrolled and managed via Casa. Navigate back to yo
 1. Click Ready
 1. Enroll your device using one of the supported registration mechanisms
 
-Repeat the above steps with another device, so you have two forms of 2FA registered for your account. 
+Repeat the above steps with another device so you have two forms of 2FA registered for your account. 
 
 ## Turn on inWebo 2FA
 
-Now that you have inWebo devices enrolled, navigate back to your credential dashboard and set your preferred authentication mechanism to inWebo. Now, your logins that require 2FA will present inWebo. 
+Now that you have enrolled inWebo devices for your account, navigate back to your credential dashboard and set your preferred authentication mechanism to inWebo. Any of your sign in attempts that require 2FA will now present inWebo. 
 
 ## Test
-Simply sign out and sign back in to Casa to test inWebo authentication. Alternatively, you can setup a quick test RP application and configure it to use the Gluu Server and inWebo for authentication to test a more standard user flow. 
+Sign out and sign back in to Casa to test inWebo authentication. Alternatively, you can setup a quick test RP application and configure it to use the Gluu Server and inWebo for authentication. This would be a more standard "SSO & 2FA" user experience.  
 
-Now you have an IDP with strong 2FA and a self-service portal ready to go. Simply connect your web, mobile, and non-web applications to the IDP for SSO to further leverage your new authentication security foundation! 
+Now you have an IDP with strong 2FA and a self-service portal ready to go. Simply configure SSO to your web, mobile, and non-web applications to further leverage your new secure identity infrastructure! 
