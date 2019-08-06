@@ -92,7 +92,7 @@ Now that you have enrolled inWebo devices for your account, navigate back to you
 ## Test
 For a quick test of inWebo 2FA, you can sign out and sign back in to Casa. Alternatively, you can setup a quick test RP application and test a more standard "SSO & 2FA" user experience.  
 
-Now you have an IDP with self-service 2FA ready to go. Simply configure single sign-on (SSO) for your web, mobile, and non-web applications to further leverage your new secure identity infrastructure!
+Now you have an IDP with self-service 2FA ready to go. Simply configure SSO for your web, mobile, and non-web applications to further leverage your new secure identity infrastructure!
 
 ## References
 
