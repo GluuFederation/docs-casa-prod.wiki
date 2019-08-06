@@ -20,7 +20,7 @@ For this tutorial, you'll need the following:
 1. Download certificates for API access. Read [this article](https://inwebo.atlassian.net/wiki/spaces/DOCS/pages/1690872/General+principle) for more details     
 
 ## Configure Gluu Server Chroot
-1. Prepare the inwebo credential file `/etc/certs/inwebo_creds.json` with `CERT_PASSWORD` which will contain the passphrase of the configured certificates. The format of the inwebo_creds.json file is - {"CERT_PASSWORD": "<password_in_plain_text>"}      
+1. Prepare the inwebo credential file `/etc/certs/inwebo_creds.json` with `CERT_PASSWORD` which will contain the passphrase of the configured certificates. The format of the `inwebo_creds.json` file is - `{"CERT_PASSWORD": "<password_in_plain_text>"} `     
 1. Download the certificate (needed to make calls to inWebo’s API) from the inWebo console. Place the certificate in `/etc/certs/<Filename.p12>`      
 
 ## Configure oxTrust
