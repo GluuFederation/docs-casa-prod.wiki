@@ -97,6 +97,6 @@ Now you have an IDP with self-service 2FA ready to go. Simply configure single s
 ## References
 
 - [Gluu Server docs](https://gluu.org/docs/ce) 
-- [inWebo](https://inwebo.com)
+- [inWebo docs](https://inwebo.atlassian.net/wiki/spaces/DOCS/overview)
 - [Casa docs](https://gluu.org/docs/casa)
  
