@@ -51,7 +51,7 @@ Follow the steps below to configure inWebo authentication via the oxTrust Admin 
 
 1.	Enable the script by ticking the check box "Enabled"
  
-Now, inWebo is an available authentication mechanism for your Gluu Server. This means that, using OpenID Connect `acr_values`, applications can now request inWebo authentication for their users. The next step for the purpose of this tutorial is to make inWebo the default authentication mechanism 
+Now, inWebo is an available authentication mechanism for your Gluu Server. This means that, using OpenID Connect `acr_values`, applications can now request inWebo authentication for their users. For the purpose of this tutorial, next we'll make inWebo the default authentication mechanism.  
 
 ### Make inWebo the Default 
 
