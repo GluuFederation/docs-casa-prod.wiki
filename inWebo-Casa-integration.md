@@ -70,7 +70,7 @@ Follow these steps:
 
 1. As an admin user, navigate to the Plugins section of your Casa web admin portal:   `../admin/plugins.zul` 
 1. Upload the inWebo Plugin
-1. Start the in Webo Plugin
+1. Start the inWebo Plugin
 1. Navigate to the Enabled Authentication Mechanisms section of your Casa admin portal: `..admin/methods.zul` 
 1. Select inWebo
 1. Save 
@@ -90,6 +90,13 @@ Repeat the above steps with another device so you have two forms of 2FA register
 Now that you have enrolled inWebo devices for your account, navigate back to your credential dashboard and set your preferred authentication mechanism to inWebo. Any of your sign in attempts that require 2FA will now present inWebo. 
 
 ## Test
-Sign out and sign back in to Casa to test inWebo authentication. Alternatively, you can setup a quick test RP application and test a more standard "SSO & 2FA" user experience.  
+For a quick test of inWebo 2FA, you can sign out and sign back in to Casa. Alternatively, you can setup a quick test RP application and test a more standard "SSO & 2FA" user experience.  
 
-Now you have an IDP with self-service 2FA ready to go. Simply configure single sign-on (SSO) for your web, mobile, and non-web applications to further leverage your new secure identity infrastructure! 
+Now you have an IDP with self-service 2FA ready to go. Simply configure single sign-on (SSO) for your web, mobile, and non-web applications to further leverage your new secure identity infrastructure!
+
+## References
+
+- [Gluu Server docs](https://gluu.org/docs/ce) 
+- [inWebo](https://inwebo.com)
+- [Casa docs](https://gluu.org/docs/casa)
+ 
