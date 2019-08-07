@@ -92,11 +92,13 @@ Follow these steps:
 
 Now inWebo credentials can be enrolled and managed via Casa. Navigate back to your credential dashboard, and you will see a new widget for inWebo Devices. 
 
+Next enroll inWebo credentials for your account: 
+
 1. Click the button to Manage inWebo devices. 
 1. Click Ready
 1. Enroll your device using one of the supported registration mechanisms
 
-Repeat the above steps with another device so you have two forms of 2FA registered for your account. 
+Repeat the above steps with another device so you have two 2FA mechanisms registered for your account -- having two strong authenticators reduces the chance of account lockout. 
 
 ## Turn on inWebo 2FA
 
