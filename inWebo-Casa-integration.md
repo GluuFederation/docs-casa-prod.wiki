@@ -23,12 +23,12 @@ For this tutorial, you'll need the following:
 
      Fill up the following values in the form and click on Update
     <table>
-     <tr><td>Called URL</td><td>https://your.gluu.hostname/oxauth/auth/inwebo/iw_va.htm</td></tr>
-     <tr><td>Authentication page</td><td>https://your.gluu.hostname/oxauth/auth/inwebo/iw_va.htm</td></tr>
-     <tr><td>Wildcard used in path</td><td>No</td></tr>
-     <tr><td>Form name</td><td>loginForm</td></tr>
-     <tr><td>Login field name</td><td>loginForm:username</td></tr>
-     <tr><td>Password field name</td><td>loginForm:password</td></tr>
+     <tr><td>Called URL</td><td>`https://your.gluu.hostname/oxauth/auth/inwebo/iw_va.htm`</td></tr>
+     <tr><td>Authentication page</td><td>`https://your.gluu.hostname/oxauth/auth/inwebo/iw_va.htm`</td></tr>
+     <tr><td>Wildcard used in path</td><td>`No`</td></tr>
+     <tr><td>Form name</td><td>`loginForm`</td></tr>
+     <tr><td>Login field name</td><td>`loginForm:username`</td></tr>
+     <tr><td>Password field name</td><td>`loginForm:password`</td></tr>
     </table>
  
 ## Configure Gluu Server chroot
