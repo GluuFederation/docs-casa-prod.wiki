@@ -63,19 +63,21 @@ Follow the steps below to configure inWebo authentication:
 1.	Select "File" as the `Location Type` and specify the `Script Path` which points to the location of the script inside chroot. The [inWebo installation script](https://github.com/GluuFederation/oxAuth/blob/version_3.1.6/Server/integrations/inwebo/inwebo.py), is included in the default Gluu Server distribution
 1.	Enable the script by ticking the check box "Enabled"
  
-Now, inWebo is an available authentication mechanism for your Gluu Server. Using OpenID Connect `acr_values`, applications can request inWebo authentication for their users. For the purpose of this tutorial, next we'll make inWebo the default authentication mechanism for your IDP. 
+Now, inWebo is an available authentication mechanism for your Gluu Server. Using OpenID Connect `acr_values`, applications can request inWebo authentication for their users. 
 
 ### Make inWebo the Default 
+For the purpose of this tutorial, next we'll make inWebo the default authentication mechanism for your IDP. This will present inWebo authentication to all applications leveraging your server, unless otherwise requested. 
+
 Follow these steps: 
 
 1.	Navigate to `Configuration` > `Manage Authentication` 
 1.	Select the `Default Authentication Method` tab.  
 1.	You'll see two options: `Default acr` and `oxTrust acr`. For the sake of this tutorial, simply change the `default_acr` field to inWebo. 
 
-Now the Gluu Server has been configured to enforce inWebo authentication. 
+Now your Gluu Server is configured to enforce inWebo authentication. 
 
 ## Setup Casa
-Next, let's configure inWebo in Casa so end-users can easily enroll and manage their inWebo authentication credentials. 
+Next, let's configure Casa so end-users can easily enroll and manage their inWebo authentication credentials. 
 
 Follow these steps: 
 
