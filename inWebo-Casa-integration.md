@@ -49,7 +49,7 @@ Follow the steps below to configure inWebo authentication:
     <tr><td>2fa_requisite</td><td>false</td></tr>
     </table>
     
-
+1.	Select "File" as the `Location Type` and specify the `Script Path` which points to the location of the script inside chroot. The [inWebo installation script](https://github.com/GluuFederation/oxAuth/blob/version_3.1.6/Server/integrations/inwebo/inwebo.py), is included in the default Gluu Server distribution
 1.	Enable the script by ticking the check box "Enabled"
  
 Now, inWebo is an available authentication mechanism for your Gluu Server. Using OpenID Connect `acr_values`, applications can request inWebo authentication for their users. For the purpose of this tutorial, next we'll make inWebo the default authentication mechanism for your IDP. 
