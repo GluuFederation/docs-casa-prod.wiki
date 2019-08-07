@@ -18,8 +18,19 @@ For this tutorial, you'll need the following:
 
 ## Configure inWebo Account     
 1. Create an inWebo account      
-1. Download certificates for API access. Read [this article](https://inwebo.atlassian.net/wiki/spaces/DOCS/pages/1690872/General+principle) for more details     
+1. Download certificates for API access. Read [this article](https://inwebo.atlassian.net/wiki/spaces/DOCS/pages/1690872/General+principle) for more details   
+1. Configure Gluu as a 'Secure site' : Navigate to the tab `Secure Sites` and select the secure site and click on the edit indicated by the pencil icon.
 
+     Fill up the following values in the form and click on Update
+    <table>
+     <tr><td>Called URL</td><td>https://your.gluu.hostname/oxauth/auth/inwebo/iw_va.htm</td></tr>
+     <tr><td>Authentication page</td><td>https://your.gluu.hostname/oxauth/auth/inwebo/iw_va.htm</td></tr>
+     <tr><td>Wildcard used in path</td><td>No</td></tr>
+     <tr><td>Form name</td><td>loginForm</td></tr>
+     <tr><td>Login field name</td><td>loginForm:username</td></tr>
+     <tr><td>Password field name</td><td>loginForm:password</td></tr>
+    </table>
+ 
 ## Configure Gluu Server chroot
 1. Prepare the inwebo credential file `/etc/certs/inwebo_creds.json` with `CERT_PASSWORD` which will contain the passphrase of the configured certificates. The format of the `inwebo_creds.json` file is - `{"CERT_PASSWORD": "<password_in_plain_text>"} `     
 1. Download the certificate from the inWebo console, which is needed to make calls to inWebo’s API. Place the certificate in `/etc/certs/<Filename.p12>`      
