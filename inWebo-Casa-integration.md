@@ -3,7 +3,7 @@
 ## Overview
 As an identity provider (IDP) and single sign-on (SSO) platform, the Gluu Server supports a wide range of standard two-factor authentication (2FA) mechanisms such as OTP, FIDO, and browser certificates. However, Gluu can also be configured to support authentication products from commercial vendors like [inWebo](https://inwebo.com), a provider of multi-factor authentication (MFA) solutions for web, mobile, and non-web applications like RADIUS, VPN, and Wi-Fi.
 
-In this tutorial, we'll explain how to configure the [Gluu Server](https://gluu.org) for 2FA using inWebo’s browser-based authentication mechanism, called Virtual Authenticator, and inWebo’s desktop and mobile app, called Authenticator 6. 
+In this tutorial, we'll explain how to configure the [Gluu Server](https://gluu.org) for 2FA using inWebo’s browser-based authenticators, called Virtual Authenticator, and inWebo’s desktop and mobile app, called Authenticator 6. 
 
 We'll also demonstrate how to setup [Casa](https://casa.gluu.org), a self-service portal for the Gluu Server, so end-user's can manage their inWebo 2FA credentials from within your IDP's domain. The value-add here is that, with Casa, end-users don't need an extra account at inWebo to manage their credentials -- they can do it directly from within your organizations account security portal.    
 
@@ -13,7 +13,7 @@ For this tutorial, you'll need the following:
 1. Gluu Server 3.1.6 -- ([Installation instructions](https://gluu.org/docs/ce/3.1.6/installation-guide/))    
 1. Casa 3.1.6 -- ([Installation instructions](https://gluu.org/docs/casa/3.1.6)) 
 1. The [inWebo installation script](https://github.com/GluuFederation/oxAuth/blob/version_3.1.6/Server/integrations/inwebo/inwebo.py), which is included in the default Gluu Server distribution    
-1. An account (Service ID) with inWebo   
+1. An account with inWebo. Request one [here](https://www.inwebo.com/inwebo-free-trial)   
 1. A smartphone with the inWebo mobile app installed  
 
 ## Configure inWebo Account     
@@ -38,7 +38,7 @@ For this tutorial, you'll need the following:
 ## Configure oxTrust
 There are two steps to complete from within the Gluu Server admin dashboard, oxTrust:
 
-1. [Enable the inWebo authentication mechanism](#enable-inwebo)
+1. [Enable the inWebo authenticator](#enable-inwebo)
 1. [Make inWebo authentication default](#make-inwebo-the-default)  
 
 ### Enable inWebo
@@ -112,6 +112,6 @@ Now you have an IDP with self-service 2FA ready to go. Simply configure SSO for 
 ## References
 
 - [Gluu Server docs](https://gluu.org/docs/ce) 
-- [inWebo docs](https://inwebo.atlassian.net/wiki/spaces/DOCS/overview)
+- [inWebo docs](http://developer.inwebo.com)
 - [Casa docs](https://gluu.org/docs/casa)
  
