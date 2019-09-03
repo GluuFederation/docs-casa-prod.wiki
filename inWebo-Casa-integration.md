@@ -34,7 +34,7 @@ For this tutorial, you'll need the following:
 1. Prepare the inWebo credential file `/etc/certs/inwebo_creds.json` with `CERT_PASSWORD` which will contain the passphrase of the configured certificates. The format of the `inwebo_creds.json` file is - `{"CERT_PASSWORD": "<password_in_plain_text>"} `     
 1. Download the certificate from the inWebo console, which is needed to make calls to inWebo’s API. Place the certificate in `/etc/certs/<Filename.p12>`      
 
-## Configure oxTrust
+## Configure authentication in Gluu
 There are two steps to complete from within the Gluu Server admin dashboard, oxTrust:
 
 1. [Enable the inWebo authenticator](#enable-inwebo)
