@@ -15,6 +15,10 @@ For this tutorial, you'll need the following:
 1. A smartphone with the inWebo mobile app installed  -- Download on [Android](https://play.google.com/store/apps/details?id=com.inwebo.authenticator&hl=en) or [iOS](https://apps.apple.com/us/app/inwebo-authenticator/id563878744)
 
 ## Configure inWebo Account     
+The first step is to configure your inWebo account to use an external identity provider. 
+
+Follow these instructions: 
+
 1. Create an inWebo account. Request one [here](https://www.inwebo.com/inwebo-free-trial)     
 1. Download certificates for API access. Read [this article](https://inwebo.atlassian.net/wiki/spaces/DOCS/pages/1690872/General+principle) for more details   
 1. Configure Gluu as a "Secure site": Navigate to the tab `Secure Sites`, select the secure site, and click the pencil icon to edit.
