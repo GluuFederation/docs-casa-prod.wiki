@@ -104,7 +104,7 @@ Repeat the above steps with another device so you have two 2FA mechanisms regist
 Now that you have enrolled inWebo devices for your account, navigate back to your credential dashboard and set your Preferred Authentication Mechanism to inWebo. For any sign in attempts that require 2FA, you will now be presented with inWebo. 
 
 ## Test
-For a quick test of inWebo 2FA, you can sign out and sign back in to Casa. Alternatively, you can setup a quick test RP application and test a more standard "SSO & 2FA" user experience.  
+For a quick test of inWebo 2FA, sign out and sign back in to Casa. After entering username and password, you will be presented with inWebo 2FA. 
 
 Now you have an IDP with self-service 2FA ready to go. Simply configure SSO for your web, mobile, and non-web applications to further leverage your new secure identity infrastructure!
 
