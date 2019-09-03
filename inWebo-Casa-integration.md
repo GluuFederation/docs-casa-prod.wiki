@@ -10,7 +10,7 @@ For this tutorial, you'll need the following:
 
 1. Gluu Server 3.1.6 -- ([installation instructions](https://gluu.org/docs/ce/3.1.6/installation-guide/))    
 1. Casa 3.1.6 -- ([installation instructions](https://gluu.org/docs/casa/3.1.6)) 
-1. The [inWebo authentication script](https://github.com/GluuFederation/oxAuth/blob/version_3.1.6/Server/integrations/inwebo/inwebo.py), which is included in the default Gluu Server distribution    
+1. The [inWebo authentication script](https://github.com/GluuFederation/oxAuth/blob/version_3.1.6/Server/integrations/inwebo/inwebo.py), which is included by default with the Gluu Server    
 1. An account with inWebo. Request one [here](https://www.inwebo.com/inwebo-free-trial)   
 1. A smartphone with the inWebo mobile app installed  -- Download on [Android](https://play.google.com/store/apps/details?id=com.inwebo.authenticator&hl=en) or [iOS](https://apps.apple.com/us/app/inwebo-authenticator/id563878744)
 
