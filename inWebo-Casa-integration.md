@@ -63,10 +63,10 @@ Follow the steps below to configure inWebo authentication:
 1.	Select "File" as the `Location Type` and specify the `Script Path` which points to the location of the script inside chroot. The [inWebo installation script](https://github.com/GluuFederation/oxAuth/blob/version_3.1.6/Server/integrations/inwebo/inwebo.py), is included in the default Gluu Server distribution
 1.	Enable the script by ticking the check box "Enabled"
  
-Now, inWebo is an available authentication mechanism for your Gluu Server. Using OpenID Connect `acr_values`, applications can request inWebo authentication for their users. 
+Now, inWebo is an available authenticator for your Gluu Server. Using OpenID Connect `acr_values`, applications can request inWebo authentication for their users. 
 
 ### Make inWebo the Default 
-For the purpose of this tutorial, next we'll make inWebo the default authentication mechanism for your IDP. This will present inWebo authentication to all applications leveraging your server, unless otherwise requested. 
+For the purpose of this tutorial, next we'll make inWebo the default authenticator for your IDP. This will present inWebo authentication to all applications leveraging your server, unless otherwise requested. 
 
 Follow these steps: 
 
@@ -84,7 +84,7 @@ Follow these steps:
 1. As an admin user, navigate to the Plugins section of your Casa web admin portal:   `../admin/plugins.zul` 
 1. Upload the inWebo Plugin
 1. Start the inWebo Plugin
-1. Navigate to the Enabled Authentication Mechanisms section of your Casa admin portal: `..admin/methods.zul` 
+1. Navigate to the Enabled Authentication Methods section of your Casa admin portal: `..admin/methods.zul` 
 1. Select inWebo
 1. Save 
 
@@ -96,13 +96,13 @@ Next enroll inWebo credentials for your account:
 
 1. Click the button to Manage inWebo devices. 
 1. Click Ready
-1. Enroll your device using one of the supported registration mechanisms
+1. Enroll your device using one of the supported registration methods
 
 Repeat the above steps with another device so you have two 2FA mechanisms registered for your account -- having two strong authenticators reduces the chance of account lockout. 
 
 ## Turn on inWebo 2FA
 
-Now that you have enrolled inWebo devices for your account, navigate back to your credential dashboard and set your preferred authentication mechanism to inWebo. Any of your sign in attempts that require 2FA will now present inWebo. 
+Now that you have enrolled inWebo devices for your account, navigate back to your credential dashboard and set your Preferred Authentication Mechanism to inWebo. For any sign in attempts that require 2FA, you will now be presented with inWebo. 
 
 ## Test
 For a quick test of inWebo 2FA, you can sign out and sign back in to Casa. Alternatively, you can setup a quick test RP application and test a more standard "SSO & 2FA" user experience.  
