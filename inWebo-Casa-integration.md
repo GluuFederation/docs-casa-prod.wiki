@@ -14,7 +14,7 @@ For this tutorial, you'll need the following:
 1. An account with inWebo. Request one [here](https://www.inwebo.com/inwebo-free-trial)   
 1. A smartphone with the inWebo mobile app installed  -- Download on [Android](https://play.google.com/store/apps/details?id=com.inwebo.authenticator&hl=en) or [iOS](https://apps.apple.com/us/app/inwebo-authenticator/id563878744)
 
-## Configure inWebo Account     
+## Setup inWebo     
 The first step is to configure your inWebo account to use an external identity provider. 
 
 Follow these instructions: 
@@ -34,17 +34,19 @@ Follow these instructions:
      <tr><td>Password field name</td><td>loginForm:password</td></tr>
     </table>
  
-## Configure Gluu Server chroot
+## Setup Gluu
+
+### Configure chroot
 1. Prepare the inWebo credential file `/etc/certs/inwebo_creds.json` with `CERT_PASSWORD` which will contain the passphrase of the configured certificates. The format of the `inwebo_creds.json` file is - `{"CERT_PASSWORD": "<password_in_plain_text>"} `     
 1. Download the certificate from the inWebo console, which is needed to make calls to inWebo’s API. Place the certificate in `/etc/certs/<Filename.p12>`      
 
-## Configure authentication in Gluu
+### Configure authentication
 There are two steps to complete from within the Gluu Server admin dashboard, oxTrust:
 
 1. [Enable the inWebo authenticator](#enable-inwebo)
 1. [Make inWebo authentication default](#make-inwebo-the-default)  
 
-### Enable inWebo
+#### Enable inWebo
 Follow the steps below to configure inWebo authentication:
 
 1. Navigate to `Configuration` > `Manage Custom Scripts`    
@@ -68,8 +70,8 @@ Follow the steps below to configure inWebo authentication:
  
 Now, inWebo is an available authenticator for your Gluu Server. Using OpenID Connect `acr_values`, applications can request inWebo authentication for their users. 
 
-### Make inWebo the Default 
-For the purpose of this tutorial, next we'll make inWebo the default authenticator for your IDP. This will present inWebo authentication to all applications leveraging your server, unless otherwise requested. 
+#### Make inWebo Default 
+For the purpose of this tutorial, next we'll make inWebo the default method of authentication for your IDP. This will present inWebo authentication to for all sign in attempts. 
 
 Follow these steps: 
 
