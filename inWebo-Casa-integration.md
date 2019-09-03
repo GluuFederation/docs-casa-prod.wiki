@@ -15,11 +15,12 @@ For this tutorial, you'll need the following:
 1. A smartphone with the inWebo mobile app installed  -- Download on [Android](https://play.google.com/store/apps/details?id=com.inwebo.authenticator&hl=en) or [iOS](https://apps.apple.com/us/app/inwebo-authenticator/id563878744)
 
 ## Configure inWebo Account     
-1. Create an inWebo account      
+1. Create an inWebo account. Request one [here](https://www.inwebo.com/inwebo-free-trial)     
 1. Download certificates for API access. Read [this article](https://inwebo.atlassian.net/wiki/spaces/DOCS/pages/1690872/General+principle) for more details   
-1. Configure Gluu as a 'Secure site' : Navigate to the tab `Secure Sites` and select the secure site and click on the edit indicated by the pencil icon.
+1. Configure Gluu as a "Secure site": Navigate to the tab `Secure Sites`, select the secure site, and click the pencil icon to edit.
 
-     Fill up the following values in the form and click on Update
+     Fill the form with the following values and click Update
+
     <table>
      <tr><td>Called URL</td><td>`https://your.gluu.hostname/oxauth/auth/inwebo/iw_va.htm`</td></tr>
      <tr><td>Authentication page</td><td>`https://your.gluu.hostname/oxauth/auth/inwebo/iw_va.htm`</td></tr>
@@ -30,7 +31,7 @@ For this tutorial, you'll need the following:
     </table>
  
 ## Configure Gluu Server chroot
-1. Prepare the inwebo credential file `/etc/certs/inwebo_creds.json` with `CERT_PASSWORD` which will contain the passphrase of the configured certificates. The format of the `inwebo_creds.json` file is - `{"CERT_PASSWORD": "<password_in_plain_text>"} `     
+1. Prepare the inWebo credential file `/etc/certs/inwebo_creds.json` with `CERT_PASSWORD` which will contain the passphrase of the configured certificates. The format of the `inwebo_creds.json` file is - `{"CERT_PASSWORD": "<password_in_plain_text>"} `     
 1. Download the certificate from the inWebo console, which is needed to make calls to inWebo’s API. Place the certificate in `/etc/certs/<Filename.p12>`      
 
 ## Configure oxTrust
