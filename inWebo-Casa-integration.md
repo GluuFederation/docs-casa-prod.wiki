@@ -97,11 +97,21 @@ Follow these steps:
 
 Now inWebo credentials can be enrolled and managed via Casa. Navigate back to your credential dashboard, and you will see a new widget for inWebo Devices. 
 
-Next enroll inWebo credentials for your account: 
 
-1. Click the button to Manage inWebo devices. 
-1. Click Ready
-1. Enroll your device using one of the supported registration methods
+To add a new inWebo credential (virtual authenticator or mobile authenticator), navigate to `2FA credentials` > `inWebo Credential`.
+Insert image here (add_inwebo_device.png) - https://drive.google.com/open?id=1qmVScqbVbocrBTwiQ4ZAGqTyKDoJDzKD
+
+Click `Ready` and an you can enroll your inWebo device by any one of the four methods listed in the screenshot.
+Insert this image here (toActivateDoThis.png) - https://drive.google.com/file/d/1E9ULuzF7Y7i7c6OTJX5KCN3YPCrqL_bd/view?usp=sharing
+
+The first two methods a and b are for adding the Authenticator app (mobile and desktop) as an inWebo device.
+Insert image here (addAuthenticatorAsInweboDevice.png) - https://drive.google.com/open?id=1IJDxpXNtpJpwi5ar9MD2dHGFnL4qO9DY
+
+The methods listed in c and d are used to add virtual authenticator (browser) as an inWebo credential
+Insert image here (addVAasInweboDevice.png) - https://drive.google.com/open?id=1B2Ukj4eyc9qYYb9fyQDAosQWcsrK2RZB
+
+Once complete, the new device will appear in a list on the same page. Click the pencil to edit the device's name, or the trashcan to delete the device.
+Insert image here (deviceList.png) - https://drive.google.com/open?id=1dP-IcUTdCmteoj-1mpV5PNFHXFSXrW8f
 
 Repeat the above steps with another device so you have two 2FA mechanisms registered for your account -- having two strong authenticators reduces the chance of account lockout. 
 
