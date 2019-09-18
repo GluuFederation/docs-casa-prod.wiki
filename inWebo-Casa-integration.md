@@ -33,7 +33,8 @@ Follow these instructions:
      <tr><td>Login field name</td><td>loginForm:username</td></tr>
      <tr><td>Password field name</td><td>loginForm:password</td></tr>
     </table>
- 
+ Insert image here (inweboConfig.png) - https://drive.google.com/open?id=11I8veBNCWVakoRmtzKUOkuVSBIVr00Wk
+
 ## Setup Gluu
 
 ### Configure chroot
@@ -64,6 +65,7 @@ Follow the steps below to configure inWebo authentication:
     <tr><td>iw_push_withoutpin</td><td>false</td></tr>
     <tr><td>2fa_requisite</td><td>false</td></tr>
     </table>
+Insert image here - ( gluuConfig.png) - https://drive.google.com/open?id=1OAcdEGnNtGmWEjuKWX9iLonJ0WEA728O
     
 1.	Select "File" as the `Location Type` and specify the `Script Path` which points to the location of the script inside chroot. The [inWebo installation script](https://github.com/GluuFederation/oxAuth/blob/version_3.1.6/Server/integrations/inwebo/inwebo.py), is included in the default Gluu Server distribution
 1.	Enable the script by ticking the check box "Enabled"
