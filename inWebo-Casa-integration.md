@@ -85,15 +85,21 @@ Now your Gluu Server is configured to enforce inWebo authentication.
 
 ## Setup Casa
 Next, let's configure Casa so end-users can easily enroll and manage their inWebo authentication credentials. 
+Install the inWebo plugin by following the steps below:
 
-Follow these steps: 
+1. [Download the plugin](https://gluu.co/inwebo-plugin)
 
-1. As an admin user, navigate to the Plugins section of your Casa web admin portal:   `../admin/plugins.zul` 
-1. Upload the inWebo Plugin
-1. Start the inWebo Plugin
-1. Navigate to the Enabled Authentication Methods section of your Casa admin portal: `..admin/methods.zul` 
-1. Select inWebo
-1. Save 
+1. Log in to Casa using an administrator account
+
+1. Visit `Administration console` > `Casa plugins`
+
+    <br>Insert image here - https://drive.google.com/open?id=1xKynbsP2vWuvS9HheuqZ19v5cQGfBvKa
+
+1. Click on `Add a plugin...` and select the plugin jar file
+
+1. Click on `Add` 
+
+Now users will see an "inWebo" menu item added in their navigation where users can enroll their inWebo credentials. 
 
 ## Enroll Devices
 
