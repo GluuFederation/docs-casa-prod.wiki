@@ -120,10 +120,10 @@ Repeat the above steps with another device so you have two 2FA mechanisms regist
 ## Test
 For a quick test of authentication using the inwebo credential, login to oxTrust. You will be presented with inwebo credentials. 
 If Virtual Authenticator has been enrolled using the plugin, you will be presented with the following screen 
-insert image here - loginUsingInweboVA.png - https://drive.google.com/open?id=1e1_hjppEmJMcu9aagQ6CIJMC7VWDuEIh
+<br>insert image here - loginUsingInweboVA.png - https://drive.google.com/open?id=1e1_hjppEmJMcu9aagQ6CIJMC7VWDuEIh
 
 Incase the mobile authenticator has been enabled, you will get the following screen
-insert image here - loginUsingInweboCreds.png - https://drive.google.com/open?id=1zypcQ-qJLf_K0Z8_uReCcJ7A2485PgX1
+<br>insert image here - loginUsingInweboCreds.png - https://drive.google.com/open?id=1zypcQ-qJLf_K0Z8_uReCcJ7A2485PgX1
 
 Now you have an IDP with self-service enrollment for inwebo credentials. Simply configure SSO for your web, mobile, and non-web applications to further leverage your new secure identity infrastructure!
 
