@@ -117,14 +117,15 @@ Insert image here (deviceList.png) - https://drive.google.com/open?id=1dP-IcUTdC
 
 Repeat the above steps with another device so you have two 2FA mechanisms registered for your account -- having two strong authenticators reduces the chance of account lockout. 
 
-## Turn on inWebo 2FA
-
-Now that you have enrolled inWebo devices for your account, navigate back to your credential dashboard and set your Preferred Authentication Mechanism to inWebo. For any sign in attempts that require 2FA, you will now be presented with inWebo. 
-
 ## Test
-For a quick test of inWebo 2FA, sign out and sign back in to Casa. After entering username and password, you will be presented with inWebo 2FA. 
+For a quick test of authentication using the inwebo credential, login to oxTrust. You will be presented with inwebo credentials. 
+If Virtual Authenticator has been enrolled using the plugin, you will be presented with the following screen 
+insert image here - loginUsingInweboVA.png - https://drive.google.com/open?id=1e1_hjppEmJMcu9aagQ6CIJMC7VWDuEIh
 
-Now you have an IDP with self-service 2FA ready to go. Simply configure SSO for your web, mobile, and non-web applications to further leverage your new secure identity infrastructure!
+Incase the mobile authenticator has been enabled, you will get the following screen
+insert image here - loginUsingInweboCreds.png - https://drive.google.com/open?id=1zypcQ-qJLf_K0Z8_uReCcJ7A2485PgX1
+
+Now you have an IDP with self-service enrollment for inwebo credentials. Simply configure SSO for your web, mobile, and non-web applications to further leverage your new secure identity infrastructure!
 
 ## References
 
