@@ -24,9 +24,9 @@ With the BWS Portal, you can do the following:
 
 ## BioID Documentation
 
-You can find all API reference at https://developer.bioid.com/bwsreference. 
-Lots of useful information about BWS is available at https://developer.bioid.com/blog.
-For liveness detection, you will find information about motion trigger helpful: https://developer.bioid.com/app-developer-guide/bioid-motion-detection
+1. You can find all API reference at https://developer.bioid.com/bwsreference. 
+2. Lots of useful information about BWS is available at https://developer.bioid.com/blog.
+3. For liveness detection, you will find information about motion trigger helpful: https://developer.bioid.com/app-developer-guide/bioid-motion-detection
 
 ## Script configurations
 
