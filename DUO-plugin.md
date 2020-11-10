@@ -15,7 +15,7 @@ In order to use this authentication mechanism your organization will need to reg
 
 ## Configure DUO Account
 
-### A. [Sign up](https://admin.duosecurity.com/) for a DUO account.
+#### A. [Sign up](https://admin.duosecurity.com/) for a DUO account.
 
 #### B. Setting up DUO Web SDK:
 1. Make the necessary configurations so as to be able to add Duo's strong two-factor authentication to your web application, complete with inline self-service enrollment and Duo Prompt(iframe which enables login and enrollment). The steps are here - https://duo.com/docs/duoweb
