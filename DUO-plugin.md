@@ -15,16 +15,16 @@ In order to use this authentication mechanism your organization will need to reg
 
 ## Configure DUO Account
 
-### [Sign up](https://admin.duosecurity.com/) for a DUO account.
+### A. [Sign up](https://admin.duosecurity.com/) for a DUO account.
 
-### Setting up DUO Web SDK:
+#### B. Setting up DUO Web SDK:
 1. Make the necessary configurations so as to be able to add Duo's strong two-factor authentication to your web application, complete with inline self-service enrollment and Duo Prompt(iframe which enables login and enrollment). The steps are here - https://duo.com/docs/duoweb
 2. Generate an akey. You'll find steps for the same in the same document under "Instructions"
 3. Note that Integration key (ikey), Secret key (skey) and akey (generated from step b.) will be used in /etc/certs/duo_creds.json in the Gluu server.
 4. Note that API hostname will be used in Gluu's interception script as property "duo_host"
 5. Enable the Self-Service Portal - https://duo.com/docs/self-service-portal
 	
-### Setting up Admin API:
+#### C. Setting up Admin API:
 1. Ensure that you have the role of an "owner" in the DUO account (Note that owner role has higher privileges over admin role). To access the Admin API, the required role for it is Duo Owner level Administrator, further details into this here: https://duo.com/docs/adminapi#first-steps. More information to the different administrator roles are here https://duo.com/docs/administration-admins#duo-administrator-roles. To get access to this tab, please ask any of the other admins on the account to raise your permissions to owner level.
 2. Note that ikey, skey  will be used in /etc/certs/duo_creds.json in the Gluu server under the name admin_api_ikey and admin_api_skey
    
