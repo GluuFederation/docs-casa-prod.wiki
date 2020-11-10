@@ -4,7 +4,7 @@
 ## DUO's MFA Service
 Multi-factor authentication from [Cisco's Duo](https://duo.com/) protects your applications by using a second source of validation, like a phone or token, to verify user identity before granting access. Duo is engineered to provide a simple, streamlined login experience for every user and application, and as a cloud-based solution, it integrates easily with your existing technology.
 
-This document will explain how to use Gluu's [Duo interception script](https://github.com/GluuFederation/casa/blob/version_4.2.2/plugins/duo/extras/DuoExternalAuthenticator.py) along with a Plugin in Casa to enroll a user's biometric traits and use it is as a method for 2FA. 
+This document will explain how to use Gluu's [Duo interception script](https://github.com/GluuFederation/casa/blob/version_4.2.2/plugins/duo/extras/DuoExternalAuthenticator.py) along with a Plugin in Casa to enroll a user's DUO credentials for 2FA. 
 
 In order to use this authentication mechanism your organization will need to register for a DUO account. 
 
