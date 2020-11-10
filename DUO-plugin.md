@@ -95,23 +95,22 @@ So far, users that log into Casa should be able to see a new entry "DUO credenti
 ![plugins page](../img/plugins/duo-menu.png)
 
 The steps to enroll your DUO credentials are self explanatory. Follow the instructions on the web page.
-You can enroll again or delete your credentials by visiting your registered credential.
+You can modify your enrollments or delete your credentials by visiting your registered credential.
 
 ![plugins page](../img/plugins/enroll_duo.png)
 
 
 
-Note - When you first use BioID you may wish to enroll a few times at different times of days or in different locations under a variety of environmental conditions. Once you can be reliably recognized, you only need to enroll again if something in your face changes significantly (such as after an accident or cosmetic surgery, or if you radically change eyeglasses, facial hair, facial jewelry, etc.) or if you often have to try more than once to be recognized. Once recognized, BioID typically adjusts itself to adapt to the changes right away.
 
-![plugins page](../img/plugins/bioid_edit_delete.png)
+![plugins page](../img/plugins/duo_delete.png)
 
-### Use the biometric credential as a second factor
+### Use the duo credential as a second factor
 Ensure you have added another credential, hopefully of a different kind, for example a mobile phone number or an OTP token. Then visit the home page and click the toggle to turn 2FA on and logout.
-Try to access the application once more and supply the username and password for the account recently used to enroll the biometric credential. Depending on the numeric level assigned to the `bioid` script, you will be prompted for a different factor, for instance, to enter an OTP code. If so, click on `Try an alternative way to sign in` and click on `Biometric credential`.
+Try to access the application once more and supply the username and password for the account recently used to enroll the duo credential. Depending on the numeric level assigned to the `duo` script, you will be prompted for a different factor, for instance, to enter an OTP code. If so, click on `Try an alternative way to sign in` and click on `Biometric credential`.
 
 ![plugins page](../img/plugins/another_way.png)
 
-Follow the instructions on the screen for verification of facial and periocular traits.
+Follow the instructions on the screen for verification duo credentials.
 
 Finally you will be redirected and get access to the application.
 
