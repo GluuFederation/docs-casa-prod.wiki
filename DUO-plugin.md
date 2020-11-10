@@ -63,9 +63,11 @@ Click on `Enable` under the script contents box, and press `Update` at the botto
 
 2. Copy oxauth.properties file from [here](https://github.com/GluuFederation/casa/blob/version_4.2.2/plugins/duo/extras/) to /opt/gluu/oxauth/custom/i18n/ inside chroot
 
+### Configure opendj
+Add "oxDuoDevices" as a custom attribute to GluuCustomPerson. Follow this [document](https://gluu.org/docs/gluu-server/4.2/admin-guide/attribute/#opendj)
+Edit 77-customAttributes.ldiff. Backup the original file. Watch out for additional spaces or line breaks.
 
 ## Plugin installation
-
 
 ### Add the plugin to Casa
 
