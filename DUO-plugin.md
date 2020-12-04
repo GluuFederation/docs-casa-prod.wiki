@@ -71,7 +71,7 @@ Edit 77-customAttributes.ldiff. Backup the original file. Watch out for addition
 
 ### Add the plugin to Casa
 
-1. [Download the plugin](https://ox.gluu.org/maven/org/gluu/casa/plugins/duo-plugin/4.2.2-SNAPSHOT/duo-plugin-4.2.2-SNAPSHOT.jar) 
+1. [Download the plugin](https://ox.gluu.org/maven/org/gluu/casa/plugins/duo-plugin/4.2.2-SNAPSHOT/duo-plugin-4.2.2-SNAPSHOT-jar-with-dependencies.jar) 
 
 1. Log in to Casa using an administrator account
 
