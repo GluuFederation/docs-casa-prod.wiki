@@ -94,7 +94,7 @@ Wait for one minute, then visit `Administration Console` > `Enabled methods` and
 ## Testing
 So far, users that log into Casa should be able to see a new entry "DUO credentials" that will appear under "2FA credentials" .
 
-![plugins page](https://github.com/GluuFederation/docs-casa-prod/tree/4.2/docs/source/img/plugins/duo-menu.png)
+![plugins page](https://github.com/GluuFederation/docs-casa-prod/blob/4.2/docs/source/img/plugins/duo-menu.png)
 
 The steps to enroll your DUO credentials are self explanatory. Follow the instructions on the web page.
 
