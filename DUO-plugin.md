@@ -26,7 +26,7 @@ In order to use this authentication mechanism your organization will need to reg
 	
 #### C. Setting up Admin API:
 1. The required role to access the Admin API is Duo "Owner" level Administrator, further details to enable the role is [here](https://duo.com/docs/adminapi#first-steps). More information to the different administrator roles are [here] (https://duo.com/docs/administration-admins#duo-administrator-roles). To get access to this tab, please ask any of the other admins on the account to raise your role to owner level.
-2. Note that ikey, skey of Admin API  will be used in /etc/certs/duo_creds.json in the Gluu server under the name admin_api_ikey and admin_api_skey
+2. Note that ikey, skey of Admin API  will be used in `/etc/certs/duo_creds.json` in the Gluu server under the name `admin_api_ikey` and `admin_api_skey`
    
 
 
